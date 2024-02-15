@@ -2,9 +2,9 @@
 
 Always have the following on your code:
 ```html 
-<!DOCTYPE html>
+<!DOCTYPE html
 <head>
-`</head>`
-`<body>`
-`</body>`
+</head>
+<body>
+</body>
 ```
